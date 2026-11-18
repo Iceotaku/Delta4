@@ -1,5 +1,6 @@
 # Delta 4
-<img width="2560" height="1440" alt="Introduce V2" src="https://github.com/user-attachments/assets/f3fc9126-7d82-4b90-9052-cca282a2d588" />
+<img width="2560" height="1440" alt="Introduce V2" src="https://github.com/user-attachments/assets/ac80c32c-fc58-4b17-8c57-a98f14cdc710" />
+
 
 Osu!lazer skin Project with Simple and minimalist Design
 
@@ -16,8 +17,7 @@ https://discord.gg/fNqQYH3bEd
 
 # Skin Status 
 Note : ( Update to ver.2 with new Semi-Darkblue color schematic made by myself )
-
-<img width="2560" height="1440" alt="StatusV2" src="https://github.com/user-attachments/assets/1c6580e2-ceb8-4ef3-8525-973f822915c1" />
+<img width="2560" height="1440" alt="StatusV2" src="https://github.com/user-attachments/assets/4d255294-be5a-4ef8-b26c-8c3b7ed18a3a" />
 
 Note : Main skin still in developerment some preview has been changed for the future without notify
 i decided to update this skin status if got some large update (such like main in-game userinterface etc ) has been update and already uploaded in main discord community
@@ -93,7 +93,7 @@ Create Project At
 
 -----------------------------------------------------------------------------------------------------------------
 
-# Preview ( Update 9/24/2026 )
+# Preview ( Update 11/18/2026 )
 
 Main Menu ( Songselect V1 ) This one has legacy now but not deleted yet
 
@@ -101,26 +101,35 @@ Main Menu ( Songselect V1 ) This one has legacy now but not deleted yet
 
 (New) Main Menu ( Songselect V2 )
 
-<img width="1920" height="1080" alt="osu!_7Kz2T5FxWP" src="https://github.com/user-attachments/assets/137854e7-5628-4523-b1fd-fedfaf07b368" />
+<img width="1920" height="1080" alt="osu!_CYpStw7Kwj" src="https://github.com/user-attachments/assets/1096c541-fdfa-4f6d-9c3b-229d1ece5f00" />
 
 Gameplay ( STD )
 
-<img width="1920" height="1080" alt="osu!_2MYsBlaVrR" src="https://github.com/user-attachments/assets/03c01e9a-1dc5-43ab-9dd2-7356d3e1c5e6" />
+<img width="1920" height="1080" alt="osu!_nHxoJkOFpC" src="https://github.com/user-attachments/assets/4483ac80-f818-421c-b3ec-411c143e2fc9" />
 
 Gameplay ( Spin )
 
-<img width="1920" height="1080" alt="osu!_N7a9ZE1Lzl" src="https://github.com/user-attachments/assets/f0d916f4-781d-4c52-87ae-78277b519b5a" />
+<img width="1920" height="1080" alt="osu!_hp4LL2Nl1y" src="https://github.com/user-attachments/assets/3e193426-1477-413b-9825-640188a3ca01" />
 
-Gameplay ( Tako )
+Gameplay ( Taiko )
 
-<img width="1920" height="1080" alt="osu!_MJa7dbPMAJ" src="https://github.com/user-attachments/assets/0c610915-a648-4138-be10-a16e7e04582a" />
+<img width="1920" height="1080" alt="osu!_IUyIYP33rY" src="https://github.com/user-attachments/assets/e0b83850-381a-4a24-a12a-ab869345e065" />
 
 Gameplay ( Ctb )
 
-<img width="1920" height="1080" alt="osu!_zHV47BDjTq" src="https://github.com/user-attachments/assets/abf0acb5-0455-49e4-8c50-c52ce3db732f" />
+<img width="1920" height="1080" alt="osu!_HrCSDDuTkA" src="https://github.com/user-attachments/assets/fd701216-732c-4973-a625-59064881609d" />
 
 Gameplay ( Mania )
 
-<img width="1920" height="1080" alt="osu!_Qf1PLs8Sgk" src="https://github.com/user-attachments/assets/5bf5aa93-2cc1-489f-8dcd-3cb1f69393dd" />
+<img width="1920" height="1080" alt="osu!_ExcwBdi8DG" src="https://github.com/user-attachments/assets/5ea1d2d0-c844-4447-a4e6-ef27f14f5167" />
+
+# RPSXC ( New gameplay for Rankplay mode )
+
+<img width="1920" height="1080" alt="osu!_SaLMwlA9iP" src="https://github.com/user-attachments/assets/642e4fe9-7627-44fa-a456-9aa317298379" />
+<img width="1920" height="1080" alt="osu!_gQhKQdIvwR" src="https://github.com/user-attachments/assets/0eacaeef-1624-45dd-918a-e40f1c205c07" />
+<img width="1920" height="1080" alt="osu!_SAOT93P90F" src="https://github.com/user-attachments/assets/ed2ece05-3710-4aeb-b1b9-175bb60eae44" />
+<img width="1920" height="1080" alt="osu!_xQJMoJbd8Q" src="https://github.com/user-attachments/assets/f698cc79-7025-43d1-aa66-b0fd9b7c64ce" />
+<img width="1920" height="1080" alt="osu!_NvintLMF9I" src="https://github.com/user-attachments/assets/9eabc4fc-4105-4703-bc22-a843cac9c4c7" />
+
 
 -----------------------------------------------------------------------------------------------------------------
