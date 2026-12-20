@@ -1,5 +1,5 @@
 # Delta 4
-<img width="2560" height="1440" alt="Introduce V2" src="https://github.com/user-attachments/assets/ac80c32c-fc58-4b17-8c57-a98f14cdc710" />
+<img width="2560" height="1440" alt="Introduce V2" src="https://github.com/user-attachments/assets/2dd68266-aac0-4d3d-82d1-ccb980346488" />
 
 
 Osu!lazer skin Project with Simple and minimalist Design
@@ -17,7 +17,7 @@ https://discord.gg/fNqQYH3bEd
 
 # Skin Status 
 Note : ( Update to ver.2 with new Semi-Darkblue color schematic made by myself )
-<img width="2560" height="1440" alt="StatusV2" src="https://github.com/user-attachments/assets/4d255294-be5a-4ef8-b26c-8c3b7ed18a3a" />
+<img width="2560" height="1440" alt="StatusV2" src="https://github.com/user-attachments/assets/3484c085-71f7-4bfd-b539-a3cea156c290" />
 
 Note : Main skin still in developerment some preview has been changed for the future without notify
 i decided to update this skin status if got some large update (such like main in-game userinterface etc ) has been update and already uploaded in main discord community
@@ -93,7 +93,7 @@ Create Project At
 
 -----------------------------------------------------------------------------------------------------------------
 
-# Preview ( Update 11/18/2026 )
+# Preview ( Update 12/20/2026 )
 
 Main Menu ( Songselect V1 ) This one has legacy now but not deleted yet
 
@@ -103,33 +103,35 @@ Main Menu ( Songselect V1 ) This one has legacy now but not deleted yet
 
 <img width="1920" height="1080" alt="osu!_CYpStw7Kwj" src="https://github.com/user-attachments/assets/1096c541-fdfa-4f6d-9c3b-229d1ece5f00" />
 
+Resultscreen (WIP)
+
+<img width="1920" height="1080" alt="osu!_Qs8DmrXhES" src="https://github.com/user-attachments/assets/b0874386-2b0f-4090-8460-c7e7b17c5eaa" />
+
 Gameplay ( STD )
 
-<img width="1920" height="1080" alt="osu!_nHxoJkOFpC" src="https://github.com/user-attachments/assets/4483ac80-f818-421c-b3ec-411c143e2fc9" />
+<img width="1920" height="1080" alt="osu!_g3w8lYVo8P" src="https://github.com/user-attachments/assets/f1945723-562d-4123-ac11-1dfda30d59d1" />
 
 Gameplay ( Spin )
 
-<img width="1920" height="1080" alt="osu!_hp4LL2Nl1y" src="https://github.com/user-attachments/assets/3e193426-1477-413b-9825-640188a3ca01" />
+<img width="1920" height="1080" alt="osu!_ipzG1MAdbz" src="https://github.com/user-attachments/assets/68181dd3-2ea1-4997-bea5-cf40352453f7" />
 
 Gameplay ( Taiko )
 
-<img width="1920" height="1080" alt="osu!_IUyIYP33rY" src="https://github.com/user-attachments/assets/e0b83850-381a-4a24-a12a-ab869345e065" />
+<img width="1920" height="1080" alt="osu!_WfyNZW2nfR" src="https://github.com/user-attachments/assets/c92f3651-f028-438b-9dfe-ecc820ca2af7" />
 
 Gameplay ( Ctb )
 
-<img width="1920" height="1080" alt="osu!_HrCSDDuTkA" src="https://github.com/user-attachments/assets/fd701216-732c-4973-a625-59064881609d" />
+<img width="1920" height="1080" alt="osu!_Q13ifWe0eV" src="https://github.com/user-attachments/assets/3ab78b36-7bc7-4abd-8553-c8a85952a130" />
 
 Gameplay ( Mania )
 
-<img width="1920" height="1080" alt="osu!_ExcwBdi8DG" src="https://github.com/user-attachments/assets/5ea1d2d0-c844-4447-a4e6-ef27f14f5167" />
+<img width="1920" height="1080" alt="osu!_ydesYxrTBH" src="https://github.com/user-attachments/assets/0d1ca487-2621-457b-a115-d711c5d379a7" />
 
 # RPSXC ( New gameplay for Rankplay mode )
 
-<img width="1920" height="1080" alt="osu!_SaLMwlA9iP" src="https://github.com/user-attachments/assets/642e4fe9-7627-44fa-a456-9aa317298379" />
-<img width="1920" height="1080" alt="osu!_gQhKQdIvwR" src="https://github.com/user-attachments/assets/0eacaeef-1624-45dd-918a-e40f1c205c07" />
-<img width="1920" height="1080" alt="osu!_SAOT93P90F" src="https://github.com/user-attachments/assets/ed2ece05-3710-4aeb-b1b9-175bb60eae44" />
-<img width="1920" height="1080" alt="osu!_xQJMoJbd8Q" src="https://github.com/user-attachments/assets/f698cc79-7025-43d1-aa66-b0fd9b7c64ce" />
-<img width="1920" height="1080" alt="osu!_NvintLMF9I" src="https://github.com/user-attachments/assets/9eabc4fc-4105-4703-bc22-a843cac9c4c7" />
-
+<img width="1920" height="1080" alt="osu!_34DTOSgOTK" src="https://github.com/user-attachments/assets/331716a8-433e-444a-a738-adba9d4e9f2f" />
+<img width="1920" height="1080" alt="osu!_OLPzzyGUd1" src="https://github.com/user-attachments/assets/994eccb7-d62c-4490-b5b5-11d90b89ccbe" />
+<img width="1920" height="1080" alt="osu!_eD8ctIWv3L" src="https://github.com/user-attachments/assets/7969dd56-dbef-4443-9b5e-3d721696141a" />
+<img width="1920" height="1080" alt="osu!_IquLjPfO3M" src="https://github.com/user-attachments/assets/66dedc0b-bef3-4573-b72c-6b1901aba87b" />
 
 -----------------------------------------------------------------------------------------------------------------
